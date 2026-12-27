@@ -1,0 +1,200 @@
+A:WES03.AGGR.01# show system information
+
+===============================================================================
+System Information
+===============================================================================
+System Name            : WES03.AGGR.01
+System Type            : 7250 IXR-R6
+===============================================================================
+
+A:WES03.AGGR.01# show chassis
+
+===============================================================================
+System Information
+===============================================================================
+  Name                              : WES03.AGGR.01
+  Type                              : 7250 IXR-R6
+  Hardware Data
+    Base MAC address                : 02:1a:00:00:07:00
+===============================================================================
+
+A:WES03.AGGR.01# show port
+
+===============================================================================
+Ports on Slot 1
+===============================================================================
+Port          Admin Link Port    Cfg  Oper LAG/ Port Port Port   C/QS/S/XFP/
+Id            State      State   MTU  MTU  Bndl Mode Encp Type   MDIMDX
+-------------------------------------------------------------------------------
+1/1/c1/1      Up    Yes  Up      9212 9212    - netw null cgige
+1/1/c2/1      Up    Yes  Up      9212 9212    - netw null cgige
+1/1/c3/1      Up    Yes  Up      9212 9212    - netw null cgige
+1/3/1         Up    Yes  Up      9212 9212    - netw null xgige
+===============================================================================
+
+A:WES03.AGGR.01# show system lldp neighbor
+Link Layer Discovery Protocol (LLDP) System Information
+
+===============================================================================
+NB = nearest-bridge   NTPMR = nearest-non-tpmr   NC = nearest-customer
+===============================================================================
+Lcl Port      Scope Remote Chassis ID  Index  Remote Port     Remote Sys Name
+-------------------------------------------------------------------------------
+1/1/c1/1      NB    02:1A:00:00:06:00  1      1/1/c3/1        WES02.AGGR.01
+1/1/c2/1      NB    02:1A:00:00:08:00  2      1/1/c1/1        WES04.AGGR.01
+1/1/c3/1      NB    02:1A:00:00:04:00  3      1/1/c3/1        NOR04.AGGR.01
+1/3/1         NB    02:5C:00:00:01:0D  4      1/1/1           RETAIL02.ACCS.01
+===============================================================================
+Number of neighbors : 4
+
+A:WES03.AGGR.01# show port 1/1/c1/1
+
+===============================================================================
+Ethernet Interface
+===============================================================================
+Description        : TO-WES02.AGGR.01
+Interface          : 1/1/c1/1                   Oper Speed       : 100 Gbps
+IfIndex            : 1610899585                 Hold time up     : 0 seconds
+===============================================================================
+
+A:WES03.AGGR.01# show port 1/1/c1/1 ethernet lldp remote-info detail
+
+===============================================================================
+Link Layer Discovery Protocol (LLDP) Port Information
+===============================================================================
+Port 1/1/c1/1 Bridge nearest-bridge Remote Peer Information
+-------------------------------------------------------------------------------
+Remote Peer Index 9 at timestamp 12/27/2026 09:34:30:
+Chassis Id Subtype    : 4 (macAddress)
+Chassis Id            : 02:1A:00:00:06:00
+PortId Subtype        : 5 (interfaceName)
+Port Id               : 31
+                        "1/1/c3/1"
+Port Description      : 1/1/c3/1
+System Name           : WES02.AGGR.01
+System Description    : n/a
+
+Remote Peer Index 9 management addresses at time 12/27/2026 09:34:30:
+Subtype/Address       : 1 (IPv4)                 10.20.0.6
+===============================================================================
+
+A:WES03.AGGR.01# show port 1/1/c2/1
+
+===============================================================================
+Ethernet Interface
+===============================================================================
+Description        : TO-WES04.AGGR.01
+Interface          : 1/1/c2/1                   Oper Speed       : 100 Gbps
+IfIndex            : 1610899649                 Hold time up     : 0 seconds
+===============================================================================
+
+A:WES03.AGGR.01# show port 1/1/c2/1 ethernet lldp remote-info detail
+
+===============================================================================
+Link Layer Discovery Protocol (LLDP) Port Information
+===============================================================================
+Port 1/1/c2/1 Bridge nearest-bridge Remote Peer Information
+-------------------------------------------------------------------------------
+Remote Peer Index 9 at timestamp 12/27/2026 09:34:30:
+Chassis Id Subtype    : 4 (macAddress)
+Chassis Id            : 02:1A:00:00:08:00
+PortId Subtype        : 5 (interfaceName)
+Port Id               : 31
+                        "1/1/c1/1"
+Port Description      : 1/1/c1/1
+System Name           : WES04.AGGR.01
+System Description    : n/a
+
+Remote Peer Index 9 management addresses at time 12/27/2026 09:34:30:
+Subtype/Address       : 1 (IPv4)                 10.20.0.8
+===============================================================================
+
+A:WES03.AGGR.01# show port 1/1/c3/1
+
+===============================================================================
+Ethernet Interface
+===============================================================================
+Description        : TO-NOR04.AGGR.01
+Interface          : 1/1/c3/1                   Oper Speed       : 100 Gbps
+IfIndex            : 1610899713                 Hold time up     : 0 seconds
+===============================================================================
+
+A:WES03.AGGR.01# show port 1/1/c3/1 ethernet lldp remote-info detail
+
+===============================================================================
+Link Layer Discovery Protocol (LLDP) Port Information
+===============================================================================
+Port 1/1/c3/1 Bridge nearest-bridge Remote Peer Information
+-------------------------------------------------------------------------------
+Remote Peer Index 9 at timestamp 12/27/2026 09:34:30:
+Chassis Id Subtype    : 4 (macAddress)
+Chassis Id            : 02:1A:00:00:04:00
+PortId Subtype        : 5 (interfaceName)
+Port Id               : 31
+                        "1/1/c3/1"
+Port Description      : 1/1/c3/1
+System Name           : NOR04.AGGR.01
+System Description    : n/a
+
+Remote Peer Index 9 management addresses at time 12/27/2026 09:34:30:
+Subtype/Address       : 1 (IPv4)                 10.20.0.4
+===============================================================================
+
+A:WES03.AGGR.01# show port 1/3/1
+
+===============================================================================
+Ethernet Interface
+===============================================================================
+Description        : Downlink to RETAIL02.ACCS.01
+Interface          : 1/3/1                      Oper Speed       : 1 Gbps
+IfIndex            : 1610899777                 Hold time up     : 0 seconds
+===============================================================================
+
+A:WES03.AGGR.01# show port 1/3/1 ethernet lldp remote-info detail
+
+===============================================================================
+Link Layer Discovery Protocol (LLDP) Port Information
+===============================================================================
+Port 1/3/1 Bridge nearest-bridge Remote Peer Information
+-------------------------------------------------------------------------------
+Remote Peer Index 9 at timestamp 12/27/2026 09:34:30:
+Chassis Id Subtype    : 4 (macAddress)
+Chassis Id            : 02:5C:00:00:01:0D
+PortId Subtype        : 5 (interfaceName)
+Port Id               : 31
+                        "1/1/1"
+Port Description      : 1/1/1
+System Name           : RETAIL02.ACCS.01
+System Description    : n/a
+
+Remote Peer Index 9 management addresses at time 12/27/2026 09:34:30:
+Subtype/Address       : 1 (IPv4)                 10.20.1.13
+===============================================================================
+
+A:WES03.AGGR.01# show router interface
+===============================================================================
+Interface Table (Router: Base)
+===============================================================================
+Interface-Name                   Adm       Opr(v4/v6)  Mode    Port/SapId
+   IP-Address                                                  PfxState
+-------------------------------------------------------------------------------
+system                           Up        Up/Down     Network system
+   10.20.0.7/32                                                n/a
+to-WES02.AGGR.01                 Up        Up/Down     Network 1/1/c1/1
+   10.30.0.11/31                                               n/a
+to-WES04.AGGR.01                 Up        Up/Down     Network 1/1/c2/1
+   10.30.0.12/31                                               n/a
+to-NOR04.AGGR.01                 Up        Up/Down     Network 1/1/c3/1
+   10.30.0.31/31                                               n/a
+MGMT-RETAIL02.ACCS.01            Up        Up/Down     Network 1/3/1:201
+   172.16.5.50/30                                              n/a
+-------------------------------------------------------------------------------
+Interfaces : 5
+===============================================================================
+
+A:WES03.AGGR.01# show service service-using vprn
+===============================================================================
+Services [vprn]
+===============================================================================
+No Matching Entries
+===============================================================================
