@@ -1,0 +1,22 @@
+# Real network data must never be committed. Only the files in demo/ and docs/ may hold data.
+*.csv
+*.xlsx
+*.xls
+*.txt
+*.log
+*.html
+*.drawio
+*.json
+lldp_*/
+ipam_backup/
+*.backup_*
+!requirements.txt
+!demo/**
+
+# Python and editors
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
